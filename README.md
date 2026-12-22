@@ -1,1 +1,1 @@
-# hello-python-demo
+Demo project
